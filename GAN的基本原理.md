@@ -3,7 +3,7 @@ GAN基本原理参考的内容：
 2. https://www.zhihu.com/topic/20070859/hot
 3. https://www.leiphone.com/news/201706/ty7H504cn7l6EVLd.html
 
-最简单的一个基于[deep learning工具箱](../Deep learning工具箱使用)工具的使用的资料可以查阅：http://blog.csdn.net/on2way/article/details/50390018
+最简单的一个基于[deep learning工具箱](https://github.com/miclUWBBasic/Si-jiacan/wiki/Deep-learning%E5%B7%A5%E5%85%B7%E7%AE%B1%E7%9A%84%E4%BD%BF%E7%94%A8)工具的使用的资料可以查阅：http://blog.csdn.net/on2way/article/details/50390018
 主要符号说明：
 ![主要符号说明](https://pic3.zhimg.com/v2-bf3fc922c94d8869c4a15cdc8eebb0f8_r.jpg)
 
